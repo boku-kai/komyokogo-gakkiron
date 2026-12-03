@@ -1,0 +1,1000 @@
+{
+ "id": "w071",
+ "repo": "komyokogo-gakkiron",
+ "repository": "https://github.com/boku-kai/komyokogo-gakkiron",
+ "title": "楽毅論 (臨書)",
+ "writer": "光明皇后",
+ "script": "楷書",
+ "era": "奈良",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Yue_Yi_lun1.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Yue_Yi_lun1.JPG",
+   "width": 445,
+   "height": 742,
+   "license": "Public domain",
+   "artist": "editor Wu Tien early 17th century",
+   "credit": "TEIHON SYODO ZENSYU(Collected Works of Calligraphy) volume 4th, ed.et publ. by KAWADE, TOKYO, 1956",
+   "description": "Rubbing of Yue Yi lun (detail): calligraphy by Wang Xizhi(ACE303?-361), China",
+   "date": "early 17th century"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89_bw.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89_bw.jpg",
+   "width": 9843,
+   "height": 2520,
+   "license": "Public domain",
+   "artist": "弘曆",
+   "credit": "115.com",
+   "description": "",
+   "date": "Qing Dynasty"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89_hx1.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89_hx1.jpg",
+   "width": 12615,
+   "height": 1102,
+   "license": "Public domain",
+   "artist": "弘曆",
+   "credit": "115.com",
+   "description": "",
+   "date": "Qing Dynasty"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89_hx2.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/4/4c/%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89_hx2.jpg",
+   "width": 28805,
+   "height": 2520,
+   "license": "Public domain",
+   "artist": "弘曆",
+   "credit": "115.com",
+   "description": "",
+   "date": "Qing Dynasty"
+  },
+  {
+   "file": "images/05.jpg",
+   "thumb": "thumbs/05.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/%E6%B8%85_%E5%BC%98%E6%9B%86_%E7%96%8F%E6%9E%97%E9%81%A0%E5%B1%B1%E6%9B%B8%E6%B3%95%EF%BC%88%E8%87%A8%E6%A8%82%E6%AF%85%E8%AB%96%EF%BC%89.jpg",
+   "width": 6693,
+   "height": 2520,
+   "license": "Public domain",
+   "artist": "弘曆",
+   "credit": "115.com",
+   "description": "",
+   "date": "Qing Dynasty"
+  },
+  {
+   "file": "images/06.jpg",
+   "thumb": "thumbs/06.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E7%BE%B2%E4%B9%8B_%E6%9B%B8%E6%A8%82%E6%AF%85%E8%AB%961.png",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/%E7%8E%8B%E7%BE%B2%E4%B9%8B_%E6%9B%B8%E6%A8%82%E6%AF%85%E8%AB%961.png",
+   "width": 1680,
+   "height": 1525,
+   "license": "Public domain",
+   "artist": "Wang Xizhi",
+   "credit": "https://theme.npm.edu.tw/exh106/calligraphy10601/ch/index.html#img1 https://theme.npm.edu.tw/exh106/calligraphy10601/ch/selectionZoom/img1.html",
+   "description": "王羲之 書樂毅論 此刻選自〈宋拓越州刻晉唐小楷冊〉",
+   "date": "宋拓本"
+  },
+  {
+   "file": "images/07.jpg",
+   "thumb": "thumbs/07.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E7%BE%B2%E4%B9%8B_%E6%9B%B8%E6%A8%82%E6%AF%85%E8%AB%962.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%E7%8E%8B%E7%BE%B2%E4%B9%8B_%E6%9B%B8%E6%A8%82%E6%AF%85%E8%AB%962.jpg",
+   "width": 2200,
+   "height": 1926,
+   "license": "Public domain",
+   "artist": "Wang Xizhi",
+   "credit": "https://theme.npm.edu.tw/exh106/calligraphy10601/ch/index.html#img1 https://theme.npm.edu.tw/exh106/calligraphy10601/common/images/selection/img1_2.jpg",
+   "description": "王羲之 書樂毅論 此刻選自〈宋拓越州刻晉唐小楷冊〉",
+   "date": "宋拓本"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1108311",
+   "title": "楽毅論",
+   "year": 1938,
+   "source": "https://dl.ndl.go.jp/pid/1108311",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1108311/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1108311/images/002-1.jpg",
+     "thumb": "ndl/1108311/thumbs/002-1.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000002",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1161,
+      361,
+      578,
+      1830
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/002-2.jpg",
+     "thumb": "ndl/1108311/thumbs/002-2.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000002",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      340,
+      344,
+      591,
+      1888
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/003-1.jpg",
+     "thumb": "ndl/1108311/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000003",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1149,
+      316,
+      612,
+      1943
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/003-2.jpg",
+     "thumb": "ndl/1108311/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000003",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      330,
+      340,
+      640,
+      1900
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/004-1.jpg",
+     "thumb": "ndl/1108311/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000004",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1174,
+      312,
+      564,
+      1962
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/004-2.jpg",
+     "thumb": "ndl/1108311/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000004",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      321,
+      335,
+      608,
+      1903
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/005-1.jpg",
+     "thumb": "ndl/1108311/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000005",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1155,
+      342,
+      581,
+      1899
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/005-2.jpg",
+     "thumb": "ndl/1108311/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000005",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      335,
+      369,
+      570,
+      1868
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/006-1.jpg",
+     "thumb": "ndl/1108311/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000006",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1147,
+      310,
+      589,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/006-2.jpg",
+     "thumb": "ndl/1108311/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000006",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      300,
+      340,
+      650,
+      1900
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/007-1.jpg",
+     "thumb": "ndl/1108311/thumbs/007-1.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000007",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1136,
+      325,
+      606,
+      1903
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/007-2.jpg",
+     "thumb": "ndl/1108311/thumbs/007-2.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000007",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      330,
+      340,
+      620,
+      1900
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/008-1.jpg",
+     "thumb": "ndl/1108311/thumbs/008-1.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000008",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1157,
+      340,
+      581,
+      1899
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/008-2.jpg",
+     "thumb": "ndl/1108311/thumbs/008-2.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000008",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      340,
+      340,
+      640,
+      1900
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/009-1.jpg",
+     "thumb": "ndl/1108311/thumbs/009-1.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000009",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1142,
+      390,
+      589,
+      1868
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/009-2.jpg",
+     "thumb": "ndl/1108311/thumbs/009-2.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000009",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      342,
+      371,
+      591,
+      1922
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/010-1.jpg",
+     "thumb": "ndl/1108311/thumbs/010-1.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000010",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1149,
+      356,
+      583,
+      1861
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/010-2.jpg",
+     "thumb": "ndl/1108311/thumbs/010-2.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000010",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      361,
+      337,
+      553,
+      1916
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/011-1.jpg",
+     "thumb": "ndl/1108311/thumbs/011-1.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000011",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1184,
+      377,
+      551,
+      1878
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/011-2.jpg",
+     "thumb": "ndl/1108311/thumbs/011-2.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000011",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      356,
+      392,
+      549,
+      1859
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/012-1.jpg",
+     "thumb": "ndl/1108311/thumbs/012-1.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000012",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1132,
+      367,
+      610,
+      1949
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/012-2.jpg",
+     "thumb": "ndl/1108311/thumbs/012-2.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000012",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      312,
+      373,
+      581,
+      1958
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/013-1.jpg",
+     "thumb": "ndl/1108311/thumbs/013-1.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000013",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1165,
+      384,
+      578,
+      1903
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/013-2.jpg",
+     "thumb": "ndl/1108311/thumbs/013-2.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000013",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      346,
+      375,
+      597,
+      1903
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/014-1.jpg",
+     "thumb": "ndl/1108311/thumbs/014-1.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000014",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1157,
+      373,
+      566,
+      1897
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/014-2.jpg",
+     "thumb": "ndl/1108311/thumbs/014-2.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000014",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      327,
+      346,
+      576,
+      1958
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/015-1.jpg",
+     "thumb": "ndl/1108311/thumbs/015-1.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000015",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1142,
+      375,
+      568,
+      1907
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/015-2.jpg",
+     "thumb": "ndl/1108311/thumbs/015-2.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000015",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      327,
+      352,
+      578,
+      1939
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/016-1.jpg",
+     "thumb": "ndl/1108311/thumbs/016-1.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000016",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1134,
+      377,
+      593,
+      1899
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/016-2.jpg",
+     "thumb": "ndl/1108311/thumbs/016-2.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000016",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      308,
+      356,
+      595,
+      1924
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/017-1.jpg",
+     "thumb": "ndl/1108311/thumbs/017-1.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000017",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1151,
+      398,
+      541,
+      1859
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/017-2.jpg",
+     "thumb": "ndl/1108311/thumbs/017-2.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000017",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      314,
+      371,
+      589,
+      1895
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/018-1.jpg",
+     "thumb": "ndl/1108311/thumbs/018-1.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000018",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1102,
+      356,
+      595,
+      1935
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/018-2.jpg",
+     "thumb": "ndl/1108311/thumbs/018-2.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000018",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      392,
+      369,
+      518,
+      1943
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/019.jpg",
+     "thumb": "ndl/1108311/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000019",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1149,
+      994,
+      537,
+      1038
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/021-1.jpg",
+     "thumb": "ndl/1108311/thumbs/021-1.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000021",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1123,
+      348,
+      662,
+      1985
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/021-2.jpg",
+     "thumb": "ndl/1108311/thumbs/021-2.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000021",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      247,
+      346,
+      662,
+      1989
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/022-1.jpg",
+     "thumb": "ndl/1108311/thumbs/022-1.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000022",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1132,
+      329,
+      662,
+      1991
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/022-2.jpg",
+     "thumb": "ndl/1108311/thumbs/022-2.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000022",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      249,
+      323,
+      660,
+      1993
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/023-1.jpg",
+     "thumb": "ndl/1108311/thumbs/023-1.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000023",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1123,
+      340,
+      662,
+      1993
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/023-2.jpg",
+     "thumb": "ndl/1108311/thumbs/023-2.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000023",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      247,
+      340,
+      662,
+      1995
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/024-1.jpg",
+     "thumb": "ndl/1108311/thumbs/024-1.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000024",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1136,
+      348,
+      658,
+      1991
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/024-2.jpg",
+     "thumb": "ndl/1108311/thumbs/024-2.jpg",
+     "frame": 24,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000024",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      245,
+      340,
+      664,
+      1997
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/025-1.jpg",
+     "thumb": "ndl/1108311/thumbs/025-1.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000025",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1134,
+      348,
+      667,
+      2000
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/025-2.jpg",
+     "thumb": "ndl/1108311/thumbs/025-2.jpg",
+     "frame": 25,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000025",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      260,
+      350,
+      667,
+      1995
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/026-1.jpg",
+     "thumb": "ndl/1108311/thumbs/026-1.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000026",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1126,
+      333,
+      660,
+      2000
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/026-2.jpg",
+     "thumb": "ndl/1108311/thumbs/026-2.jpg",
+     "frame": 26,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000026",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      241,
+      331,
+      673,
+      2000
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/027-1.jpg",
+     "thumb": "ndl/1108311/thumbs/027-1.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000027",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1130,
+      312,
+      660,
+      2002
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/027-2.jpg",
+     "thumb": "ndl/1108311/thumbs/027-2.jpg",
+     "frame": 27,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000027",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      249,
+      310,
+      667,
+      2002
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/028-1.jpg",
+     "thumb": "ndl/1108311/thumbs/028-1.jpg",
+     "frame": 28,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000028",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      1123,
+      329,
+      669,
+      1991
+     ]
+    },
+    {
+     "file": "ndl/1108311/images/028-2.jpg",
+     "thumb": "ndl/1108311/thumbs/028-2.jpg",
+     "frame": 28,
+     "original": "https://dl.ndl.go.jp/api/iiif/1108311/R0000028",
+     "width": 2096,
+     "height": 2546,
+     "rect": [
+      239,
+      323,
+      667,
+      1991
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1139125",
+   "title": "楽毅論三種",
+   "year": 1942,
+   "source": "https://dl.ndl.go.jp/pid/1139125",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1139125/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1139125/images/002.jpg",
+     "thumb": "ndl/1139125/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000002",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      558,
+      322,
+      960,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1139125/images/003-1.jpg",
+     "thumb": "ndl/1139125/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000003",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      2000,
+      320,
+      925,
+      2050
+     ]
+    },
+    {
+     "file": "ndl/1139125/images/003-2.jpg",
+     "thumb": "ndl/1139125/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000003",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      575,
+      300,
+      920,
+      2060
+     ]
+    },
+    {
+     "file": "ndl/1139125/images/004-1.jpg",
+     "thumb": "ndl/1139125/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000004",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      2030,
+      300,
+      870,
+      2055
+     ]
+    },
+    {
+     "file": "ndl/1139125/images/004-2.jpg",
+     "thumb": "ndl/1139125/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000004",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      555,
+      320,
+      1000,
+      2040
+     ]
+    },
+    {
+     "file": "ndl/1139125/images/005-1.jpg",
+     "thumb": "ndl/1139125/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000005",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      1970,
+      320,
+      900,
+      2040
+     ]
+    },
+    {
+     "file": "ndl/1139125/images/005-2.jpg",
+     "thumb": "ndl/1139125/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000005",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      550,
+      345,
+      990,
+      2020
+     ]
+    },
+    {
+     "file": "ndl/1139125/images/006.jpg",
+     "thumb": "ndl/1139125/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1139125/R0000006",
+     "width": 3470,
+     "height": 2744,
+     "rect": [
+      2075,
+      365,
+      810,
+      2005
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/009.jpg",
+     "thumb": "ndl/1017892/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000009",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      640,
+      430,
+      1160,
+      1625
+     ],
+     "rotate": -90
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 665,
+  "books": [
+   {
+    "book": "楽毅論 (1938 年の複製)",
+    "year": "1938",
+    "source": "https://dl.ndl.go.jp/pid/1108311",
+    "holder": "国立国会図書館",
+    "count": 665,
+    "scripts": {
+     "楷書": 665
+    }
+   }
+  ]
+ }
+}
